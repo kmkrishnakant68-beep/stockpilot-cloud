@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-03T21:12:49+00:00",
+  "generated_at_utc": "2026-12-04T09:19:12+00:00",
   "provider": "Yahoo Finance via yfinance (quotes may be delayed)",
   "stocks": [
     {
       "ticker": "MSFT",
       "as_of_date": "2026-12-03",
-      "checked_at_utc": "2026-12-03T21:12:49+00:00",
+      "checked_at_utc": "2026-12-04T09:19:12+00:00",
       "price_mode": "completed daily close",
       "price": 467.11,
       "status": "ok",
@@ -55,7 +55,7 @@
     {
       "ticker": "GOOGL",
       "as_of_date": "2026-12-03",
-      "checked_at_utc": "2026-12-03T21:12:49+00:00",
+      "checked_at_utc": "2026-12-04T09:19:12+00:00",
       "price_mode": "completed daily close",
       "price": 291.71,
       "status": "ok",
@@ -105,7 +105,7 @@
     {
       "ticker": "NVDA",
       "as_of_date": "2026-12-03",
-      "checked_at_utc": "2026-12-03T21:12:49+00:00",
+      "checked_at_utc": "2026-12-04T09:19:12+00:00",
       "price_mode": "completed daily close",
       "price": 150.57,
       "status": "ok",
@@ -155,7 +155,7 @@
     {
       "ticker": "AMD",
       "as_of_date": "2026-12-03",
-      "checked_at_utc": "2026-12-03T21:12:49+00:00",
+      "checked_at_utc": "2026-12-04T09:19:12+00:00",
       "price_mode": "completed daily close",
       "price": 490.43,
       "status": "ok",
@@ -205,7 +205,7 @@
     {
       "ticker": "META",
       "as_of_date": "2026-12-03",
-      "checked_at_utc": "2026-12-03T21:12:49+00:00",
+      "checked_at_utc": "2026-12-04T09:19:12+00:00",
       "price_mode": "completed daily close",
       "price": 627.51,
       "status": "ok",
@@ -255,7 +255,7 @@
     {
       "ticker": "AVGO",
       "as_of_date": "2026-12-03",
-      "checked_at_utc": "2026-12-03T21:12:49+00:00",
+      "checked_at_utc": "2026-12-04T09:19:12+00:00",
       "price_mode": "completed daily close",
       "price": 344.08,
       "status": "ok",
@@ -305,7 +305,7 @@
     {
       "ticker": "VOO",
       "as_of_date": "2026-12-03",
-      "checked_at_utc": "2026-12-03T21:12:49+00:00",
+      "checked_at_utc": "2026-12-04T09:19:12+00:00",
       "price_mode": "completed daily close",
       "price": 679.48,
       "status": "ok",
@@ -355,7 +355,7 @@
     {
       "ticker": "SMH",
       "as_of_date": "2026-12-03",
-      "checked_at_utc": "2026-12-03T21:12:49+00:00",
+      "checked_at_utc": "2026-12-04T09:19:12+00:00",
       "price_mode": "completed daily close",
       "price": 469.17,
       "status": "ok",
@@ -405,9 +405,9 @@
     {
       "ticker": "DRAM",
       "as_of_date": "2026-12-03",
-      "checked_at_utc": "2026-12-03T21:12:49+00:00",
+      "checked_at_utc": "2026-12-04T09:19:12+00:00",
       "price_mode": "completed daily close",
-      "price": 44.43,
+      "price": 44.57,
       "status": "ok",
       "trend30": [
         45.68,
@@ -439,10 +439,10 @@
         40.93,
         42.88,
         41.96,
-        44.43
+        44.57
       ],
-      "ma50": 48.064,
-      "distance50_pct": -7.56,
+      "ma50": 48.0668,
+      "distance50_pct": -7.27,
       "below50": true,
       "crossed_below50": false,
       "signal50": "BELOW",
@@ -455,7 +455,7 @@
     {
       "ticker": "ASML",
       "as_of_date": "2026-12-03",
-      "checked_at_utc": "2026-12-03T21:12:49+00:00",
+      "checked_at_utc": "2026-12-04T09:19:12+00:00",
       "price_mode": "completed daily close",
       "price": 1368.22,
       "status": "ok",
@@ -505,7 +505,7 @@
     {
       "ticker": "GOOG",
       "as_of_date": "2026-12-03",
-      "checked_at_utc": "2026-12-03T21:12:49+00:00",
+      "checked_at_utc": "2026-12-04T09:19:12+00:00",
       "price_mode": "completed daily close",
       "price": 287.74,
       "status": "ok",
@@ -555,9 +555,9 @@
     {
       "ticker": "TSM",
       "as_of_date": "2026-12-03",
-      "checked_at_utc": "2026-12-03T21:12:49+00:00",
+      "checked_at_utc": "2026-12-04T09:19:12+00:00",
       "price_mode": "completed daily close",
-      "price": 375.74,
+      "price": 376.05,
       "status": "ok",
       "trend30": [
         412.35,
@@ -589,15 +589,15 @@
         365.37,
         378.32,
         370.61,
-        375.74
+        376.05
       ],
-      "ma50": 410.9578,
-      "distance50_pct": -8.57,
+      "ma50": 410.964,
+      "distance50_pct": -8.5,
       "below50": true,
       "crossed_below50": false,
       "signal50": "BELOW",
-      "ma200": 403.5509,
-      "distance200_pct": -6.89,
+      "ma200": 403.5524,
+      "distance200_pct": -6.82,
       "below200": true,
       "crossed_below200": false,
       "signal200": "BELOW"
@@ -605,7 +605,7 @@
     {
       "ticker": "MU",
       "as_of_date": "2026-12-03",
-      "checked_at_utc": "2026-12-03T21:12:49+00:00",
+      "checked_at_utc": "2026-12-04T09:19:12+00:00",
       "price_mode": "completed daily close",
       "price": 761.1,
       "status": "ok",
@@ -655,7 +655,7 @@
     {
       "ticker": "IREN",
       "as_of_date": "2026-12-03",
-      "checked_at_utc": "2026-12-03T21:12:49+00:00",
+      "checked_at_utc": "2026-12-04T09:19:12+00:00",
       "price_mode": "completed daily close",
       "price": 16.3,
       "status": "ok",
@@ -705,7 +705,7 @@
     {
       "ticker": "NBIS",
       "as_of_date": "2026-12-03",
-      "checked_at_utc": "2026-12-03T21:12:49+00:00",
+      "checked_at_utc": "2026-12-04T09:19:12+00:00",
       "price_mode": "completed daily close",
       "price": 114.85,
       "status": "ok",
