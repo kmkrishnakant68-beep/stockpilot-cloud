@@ -58,3 +58,4 @@ checked_at_utc,ticker,event,price,moving_average,price_mode
 2026-12-04T22:12:05+00:00,VOO,CROSSED BELOW 200D SMA,669.37,675.5004,completed daily close
 2026-12-08T03:50:19+00:00,AMD,CROSSED BELOW 200D SMA,428.69,441.5122,completed daily close
 2026-12-10T05:16:56+00:00,META,CROSSED BELOW 50D SMA,651.17,656.7894,completed daily close
+2026-12-11T07:19:51+00:00,MSFT,CROSSED BELOW 200D SMA,441.6,448.4369,completed daily close

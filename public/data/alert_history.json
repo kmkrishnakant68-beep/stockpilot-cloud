@@ -1,6 +1,14 @@
 {
   "alerts": [
     {
+      "checked_at_utc": "2026-12-11T07:19:51+00:00",
+      "ticker": "MSFT",
+      "event": "CROSSED BELOW 200D SMA",
+      "price": "441.6",
+      "moving_average": "448.4369",
+      "price_mode": "completed daily close"
+    },
+    {
       "checked_at_utc": "2026-12-10T05:16:56+00:00",
       "ticker": "META",
       "event": "CROSSED BELOW 50D SMA",
