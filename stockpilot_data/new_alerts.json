@@ -1,13 +1,4 @@
 {
-  "generated_at_utc": "2026-12-18T19:17:31+00:00",
-  "alerts": [
-    {
-      "checked_at_utc": "2026-12-18T19:17:31+00:00",
-      "ticker": "DRAM",
-      "event": "CROSSED BELOW 50D SMA",
-      "price": 41.8314,
-      "moving_average": 43.732,
-      "price_mode": "indicative session quote (may be delayed)"
-    }
-  ]
+  "generated_at_utc": "2026-12-18T19:48:24+00:00",
+  "alerts": []
 }
