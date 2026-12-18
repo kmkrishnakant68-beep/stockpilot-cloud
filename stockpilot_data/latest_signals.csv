@@ -1,16 +1,16 @@
 ticker,as_of_date,price,ma50,ma200,distance50_pct,distance200_pct,signal50,signal200,below50,below200,crossed_below50,crossed_below200,price_mode,checked_at_utc,status
-MSFT,2026-12-17,439.2,503.241,449.1856,-12.73,-2.22,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-17T23:09:12+00:00,ok
-GOOGL,2026-12-17,279.92,298.8074,334.2812,-6.32,-16.26,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-17T23:09:12+00:00,ok
-NVDA,2026-12-17,137.77,175.9236,199.1405,-21.69,-30.82,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-17T23:09:12+00:00,ok
-AMD,2026-12-17,507.18,496.189,450.7804,2.22,12.51,AT / ABOVE,AT / ABOVE,False,False,False,False,completed daily close,2026-12-17T23:09:12+00:00,ok
-META,2026-12-17,703.8,649.8688,627.8041,8.3,12.11,AT / ABOVE,AT / ABOVE,False,False,False,False,completed daily close,2026-12-17T23:09:12+00:00,ok
-AVGO,2026-12-17,389.05,334.1568,367.9518,16.43,5.73,AT / ABOVE,AT / ABOVE,False,False,False,False,completed daily close,2026-12-17T23:09:12+00:00,ok
-VOO,2026-12-17,660.95,682.9388,676.4067,-3.22,-2.29,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-17T23:09:12+00:00,ok
-SMH,2026-12-17,468.28,490.473,527.7636,-4.52,-11.27,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-17T23:09:12+00:00,ok
-DRAM,2026-12-17,44.4,44.034,,0.83,,AT / ABOVE,INSUFFICIENT HISTORY,False,,False,False,completed daily close,2026-12-17T23:09:12+00:00,ok
-ASML,2026-12-17,1396.2,1473.9696,1590.8605,-5.28,-12.24,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-17T23:09:12+00:00,ok
-GOOG,2026-12-17,275.29,295.7668,331.8089,-6.92,-17.03,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-17T23:09:12+00:00,ok
-TSM,2026-12-17,357.07,385.4548,401.8478,-7.36,-11.14,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-17T23:09:12+00:00,ok
-MU,2026-12-17,859.81,796.4348,800.3733,7.96,7.43,AT / ABOVE,AT / ABOVE,False,False,False,False,completed daily close,2026-12-17T23:09:12+00:00,ok
-IREN,2026-12-17,13.19,20.4288,39.1481,-35.43,-66.31,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-17T23:09:12+00:00,ok
-NBIS,2026-12-17,102.34,132.4466,179.6025,-22.73,-43.02,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-17T23:09:12+00:00,ok
+MSFT,2026-12-18,450.6401,501.8016,449.3854,-10.2,0.28,BELOW,AT / ABOVE,True,False,False,False,indicative session quote (may be delayed),2026-12-18T19:17:31+00:00,ok
+GOOGL,2026-12-18,282.9,297.4996,334.1913,-4.91,-15.35,BELOW,BELOW,True,True,False,False,indicative session quote (may be delayed),2026-12-18T19:17:31+00:00,ok
+NVDA,2026-12-18,138.7728,174.0895,198.9176,-20.29,-30.24,BELOW,BELOW,True,True,False,False,indicative session quote (may be delayed),2026-12-18T19:17:31+00:00,ok
+AMD,2026-12-18,514.575,494.0669,452.356,4.15,13.75,AT / ABOVE,AT / ABOVE,False,False,False,False,indicative session quote (may be delayed),2026-12-18T19:17:31+00:00,ok
+META,2026-12-18,714.5,649.741,628.0738,9.97,13.76,AT / ABOVE,AT / ABOVE,False,False,False,False,indicative session quote (may be delayed),2026-12-18T19:17:31+00:00,ok
+AVGO,2026-12-18,391.05,334.775,368.2432,16.81,6.19,AT / ABOVE,AT / ABOVE,False,False,False,False,indicative session quote (may be delayed),2026-12-18T19:17:31+00:00,ok
+VOO,2026-12-18,669.61,682.1054,676.6207,-1.83,-1.04,BELOW,BELOW,True,True,False,False,indicative session quote (may be delayed),2026-12-18T19:17:31+00:00,ok
+SMH,2026-12-18,468.425,487.6961,528.129,-3.95,-11.3,BELOW,BELOW,True,True,False,False,indicative session quote (may be delayed),2026-12-18T19:17:31+00:00,ok
+DRAM,2026-12-18,41.8314,43.732,,-4.35,,CROSSED BELOW,INSUFFICIENT HISTORY,True,,True,False,indicative session quote (may be delayed),2026-12-18T19:17:31+00:00,ok
+ASML,2026-12-18,1431.6295,1467.2064,1591.1768,-2.42,-10.03,BELOW,BELOW,True,True,False,False,indicative session quote (may be delayed),2026-12-18T19:17:31+00:00,ok
+GOOG,2026-12-18,278.59,294.4414,331.6973,-5.38,-16.01,BELOW,BELOW,True,True,False,False,indicative session quote (may be delayed),2026-12-18T19:17:31+00:00,ok
+TSM,2026-12-18,356.44,383.4238,401.8607,-7.04,-11.3,BELOW,BELOW,True,True,False,False,indicative session quote (may be delayed),2026-12-18T19:17:31+00:00,ok
+MU,2026-12-18,803.2918,791.7838,802.4045,1.45,0.11,AT / ABOVE,AT / ABOVE,False,False,False,False,indicative session quote (may be delayed),2026-12-18T19:17:31+00:00,ok
+IREN,2026-12-18,13.675,19.9881,39.0159,-31.58,-64.95,BELOW,BELOW,True,True,False,False,indicative session quote (may be delayed),2026-12-18T19:17:31+00:00,ok
+NBIS,2026-12-18,105.35,130.1594,179.651,-19.06,-41.36,BELOW,BELOW,True,True,False,False,indicative session quote (may be delayed),2026-12-18T19:17:31+00:00,ok
