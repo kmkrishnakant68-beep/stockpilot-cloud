@@ -1,21 +1,4 @@
 {
-  "generated_at_utc": "2026-12-22T20:34:45+00:00",
-  "alerts": [
-    {
-      "checked_at_utc": "2026-12-22T20:34:45+00:00",
-      "ticker": "AMD",
-      "event": "CROSSED BELOW 50D SMA",
-      "price": 471.1199,
-      "moving_average": 489.5066,
-      "price_mode": "indicative session quote (may be delayed)"
-    },
-    {
-      "checked_at_utc": "2026-12-22T20:34:45+00:00",
-      "ticker": "MU",
-      "event": "CROSSED BELOW 50D SMA",
-      "price": 771.485,
-      "moving_average": 782.9143,
-      "price_mode": "indicative session quote (may be delayed)"
-    }
-  ]
+  "generated_at_utc": "2026-12-22T20:53:22+00:00",
+  "alerts": []
 }
