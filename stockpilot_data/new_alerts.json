@@ -1,4 +1,21 @@
 {
-  "generated_at_utc": "2026-12-25T20:36:10+00:00",
-  "alerts": []
+  "generated_at_utc": "2026-12-28T23:58:14+00:00",
+  "alerts": [
+    {
+      "checked_at_utc": "2026-12-28T23:58:14+00:00",
+      "ticker": "GOOGL",
+      "event": "CROSSED BELOW 50D SMA",
+      "price": 290.16,
+      "moving_average": 291.4424,
+      "price_mode": "completed daily close"
+    },
+    {
+      "checked_at_utc": "2026-12-28T23:58:14+00:00",
+      "ticker": "GOOG",
+      "event": "CROSSED BELOW 50D SMA",
+      "price": 285.76,
+      "moving_average": 288.3906,
+      "price_mode": "completed daily close"
+    }
+  ]
 }
