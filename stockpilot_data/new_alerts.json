@@ -1,4 +1,29 @@
 {
-  "generated_at_utc": "2026-12-29T04:01:54+00:00",
-  "alerts": []
+  "generated_at_utc": "2026-12-29T21:36:21+00:00",
+  "alerts": [
+    {
+      "checked_at_utc": "2026-12-29T21:36:21+00:00",
+      "ticker": "AMD",
+      "event": "CROSSED BELOW 50D SMA",
+      "price": 476.95,
+      "moving_average": 482.8464,
+      "price_mode": "completed daily close"
+    },
+    {
+      "checked_at_utc": "2026-12-29T21:36:21+00:00",
+      "ticker": "VOO",
+      "event": "CROSSED BELOW 50D SMA",
+      "price": 676.87,
+      "moving_average": 677.9314,
+      "price_mode": "completed daily close"
+    },
+    {
+      "checked_at_utc": "2026-12-29T21:36:21+00:00",
+      "ticker": "VOO",
+      "event": "CROSSED BELOW 200D SMA",
+      "price": 676.87,
+      "moving_average": 678.3563,
+      "price_mode": "completed daily close"
+    }
+  ]
 }

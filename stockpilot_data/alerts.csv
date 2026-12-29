@@ -66,3 +66,6 @@ checked_at_utc,ticker,event,price,moving_average,price_mode
 2026-12-24T20:17:14+00:00,AMD,CROSSED BELOW 50D SMA,481.1,485.4444,indicative session quote (may be delayed)
 2026-12-28T23:58:14+00:00,GOOGL,CROSSED BELOW 50D SMA,290.16,291.4424,completed daily close
 2026-12-28T23:58:14+00:00,GOOG,CROSSED BELOW 50D SMA,285.76,288.3906,completed daily close
+2026-12-29T21:36:21+00:00,AMD,CROSSED BELOW 50D SMA,476.95,482.8464,completed daily close
+2026-12-29T21:36:21+00:00,VOO,CROSSED BELOW 50D SMA,676.87,677.9314,completed daily close
+2026-12-29T21:36:21+00:00,VOO,CROSSED BELOW 200D SMA,676.87,678.3563,completed daily close
