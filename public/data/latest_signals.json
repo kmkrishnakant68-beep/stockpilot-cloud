@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-30T20:54:50+00:00",
+  "generated_at_utc": "2026-12-30T21:27:00+00:00",
   "provider": "Yahoo Finance via yfinance (quotes may be delayed)",
   "stocks": [
     {
       "ticker": "MSFT",
       "as_of_date": "2026-12-30",
-      "checked_at_utc": "2026-12-30T20:54:50+00:00",
-      "price_mode": "indicative session quote (may be delayed)",
-      "price": 462.19,
+      "checked_at_utc": "2026-12-30T21:27:00+00:00",
+      "price_mode": "completed daily close",
+      "price": 462.17,
       "status": "ok",
       "trend30": [
         506.24,
@@ -39,15 +39,15 @@
         466.63,
         463.73,
         461.84,
-        462.19
+        462.17
       ],
-      "ma50": 491.3698,
+      "ma50": 491.3694,
       "distance50_pct": -5.94,
       "below50": true,
       "crossed_below50": false,
       "signal50": "BELOW",
-      "ma200": 451.4224,
-      "distance200_pct": 2.39,
+      "ma200": 451.4223,
+      "distance200_pct": 2.38,
       "below200": false,
       "crossed_below200": false,
       "signal200": "AT / ABOVE"
@@ -55,9 +55,9 @@
     {
       "ticker": "GOOGL",
       "as_of_date": "2026-12-30",
-      "checked_at_utc": "2026-12-30T20:54:50+00:00",
-      "price_mode": "indicative session quote (may be delayed)",
-      "price": 282.47,
+      "checked_at_utc": "2026-12-30T21:27:00+00:00",
+      "price_mode": "completed daily close",
+      "price": 282.05,
       "status": "ok",
       "trend30": [
         280.2,
@@ -89,15 +89,15 @@
         292.91,
         290.16,
         285.55,
-        282.47
+        282.05
       ],
-      "ma50": 289.1074,
-      "distance50_pct": -2.3,
+      "ma50": 289.099,
+      "distance50_pct": -2.44,
       "below50": true,
       "crossed_below50": false,
       "signal50": "BELOW",
-      "ma200": 333.6322,
-      "distance200_pct": -15.33,
+      "ma200": 333.6301,
+      "distance200_pct": -15.46,
       "below200": true,
       "crossed_below200": false,
       "signal200": "BELOW"
@@ -105,9 +105,9 @@
     {
       "ticker": "NVDA",
       "as_of_date": "2026-12-30",
-      "checked_at_utc": "2026-12-30T20:54:50+00:00",
-      "price_mode": "indicative session quote (may be delayed)",
-      "price": 136.73,
+      "checked_at_utc": "2026-12-30T21:27:00+00:00",
+      "price_mode": "completed daily close",
+      "price": 136.67,
       "status": "ok",
       "trend30": [
         155.46,
@@ -139,15 +139,15 @@
         141.83,
         141.85,
         140.11,
-        136.73
+        136.67
       ],
-      "ma50": 162.615,
-      "distance50_pct": -15.92,
+      "ma50": 162.6138,
+      "distance50_pct": -15.95,
       "below50": true,
       "crossed_below50": false,
       "signal50": "BELOW",
-      "ma200": 197.429,
-      "distance200_pct": -30.74,
+      "ma200": 197.4287,
+      "distance200_pct": -30.77,
       "below200": true,
       "crossed_below200": false,
       "signal200": "BELOW"
@@ -155,9 +155,9 @@
     {
       "ticker": "AMD",
       "as_of_date": "2026-12-30",
-      "checked_at_utc": "2026-12-30T20:54:50+00:00",
-      "price_mode": "indicative session quote (may be delayed)",
-      "price": 473.78,
+      "checked_at_utc": "2026-12-30T21:27:00+00:00",
+      "price_mode": "completed daily close",
+      "price": 473.05,
       "status": "ok",
       "trend30": [
         503.41,
@@ -189,15 +189,15 @@
         481.1,
         484.13,
         476.95,
-        473.78
+        473.05
       ],
-      "ma50": 481.561,
-      "distance50_pct": -1.62,
+      "ma50": 481.5464,
+      "distance50_pct": -1.76,
       "below50": true,
       "crossed_below50": false,
       "signal50": "BELOW",
-      "ma200": 462.3137,
-      "distance200_pct": 2.48,
+      "ma200": 462.3101,
+      "distance200_pct": 2.32,
       "below200": false,
       "crossed_below200": false,
       "signal200": "AT / ABOVE"
@@ -205,9 +205,9 @@
     {
       "ticker": "META",
       "as_of_date": "2026-12-30",
-      "checked_at_utc": "2026-12-30T20:54:50+00:00",
-      "price_mode": "indicative session quote (may be delayed)",
-      "price": 705.1335,
+      "checked_at_utc": "2026-12-30T21:27:00+00:00",
+      "price_mode": "completed daily close",
+      "price": 705.19,
       "status": "ok",
       "trend30": [
         618.87,
@@ -239,15 +239,15 @@
         736.89,
         729.11,
         722.07,
-        705.1335
+        705.19
       ],
-      "ma50": 648.9961,
-      "distance50_pct": 8.65,
+      "ma50": 648.9972,
+      "distance50_pct": 8.66,
       "below50": false,
       "crossed_below50": false,
       "signal50": "AT / ABOVE",
-      "ma200": 631.0508,
-      "distance200_pct": 11.74,
+      "ma200": 631.051,
+      "distance200_pct": 11.75,
       "below200": false,
       "crossed_below200": false,
       "signal200": "AT / ABOVE"
@@ -255,9 +255,9 @@
     {
       "ticker": "AVGO",
       "as_of_date": "2026-12-30",
-      "checked_at_utc": "2026-12-30T20:54:50+00:00",
-      "price_mode": "indicative session quote (may be delayed)",
-      "price": 394.87,
+      "checked_at_utc": "2026-12-30T21:27:00+00:00",
+      "price_mode": "completed daily close",
+      "price": 393.69,
       "status": "ok",
       "trend30": [
         341.6,
@@ -289,15 +289,15 @@
         398.38,
         404.12,
         397.98,
-        394.87
+        393.69
       ],
-      "ma50": 341.8996,
-      "distance50_pct": 15.49,
+      "ma50": 341.876,
+      "distance50_pct": 15.16,
       "below50": false,
       "crossed_below50": false,
       "signal50": "AT / ABOVE",
-      "ma200": 370.4447,
-      "distance200_pct": 6.59,
+      "ma200": 370.4388,
+      "distance200_pct": 6.28,
       "below200": false,
       "crossed_below200": false,
       "signal200": "AT / ABOVE"
@@ -305,9 +305,9 @@
     {
       "ticker": "VOO",
       "as_of_date": "2026-12-30",
-      "checked_at_utc": "2026-12-30T20:54:50+00:00",
-      "price_mode": "indicative session quote (may be delayed)",
-      "price": 671.52,
+      "checked_at_utc": "2026-12-30T21:27:00+00:00",
+      "price_mode": "completed daily close",
+      "price": 671.0,
       "status": "ok",
       "trend30": [
         673.19,
@@ -339,15 +339,15 @@
         680.68,
         679.22,
         676.87,
-        671.52
+        671.0
       ],
-      "ma50": 677.2698,
-      "distance50_pct": -0.85,
+      "ma50": 677.2594,
+      "distance50_pct": -0.92,
       "below50": true,
       "crossed_below50": false,
       "signal50": "BELOW",
-      "ma200": 678.638,
-      "distance200_pct": -1.05,
+      "ma200": 678.6354,
+      "distance200_pct": -1.13,
       "below200": true,
       "crossed_below200": false,
       "signal200": "BELOW"
@@ -355,9 +355,9 @@
     {
       "ticker": "SMH",
       "as_of_date": "2026-12-30",
-      "checked_at_utc": "2026-12-30T20:54:50+00:00",
-      "price_mode": "indicative session quote (may be delayed)",
-      "price": 438.0,
+      "checked_at_utc": "2026-12-30T21:27:00+00:00",
+      "price_mode": "completed daily close",
+      "price": 437.14,
       "status": "ok",
       "trend30": [
         460.1,
@@ -389,15 +389,15 @@
         448.65,
         451.88,
         444.03,
-        438.0
+        437.14
       ],
-      "ma50": 470.7348,
-      "distance50_pct": -6.95,
+      "ma50": 470.7176,
+      "distance50_pct": -7.13,
       "below50": true,
       "crossed_below50": false,
       "signal50": "BELOW",
-      "ma200": 530.1467,
-      "distance200_pct": -17.38,
+      "ma200": 530.1424,
+      "distance200_pct": -17.54,
       "below200": true,
       "crossed_below200": false,
       "signal200": "BELOW"
@@ -405,9 +405,9 @@
     {
       "ticker": "DRAM",
       "as_of_date": "2026-12-30",
-      "checked_at_utc": "2026-12-30T20:54:50+00:00",
-      "price_mode": "indicative session quote (may be delayed)",
-      "price": 37.725,
+      "checked_at_utc": "2026-12-30T21:27:00+00:00",
+      "price_mode": "completed daily close",
+      "price": 37.69,
       "status": "ok",
       "trend30": [
         38.93,
@@ -439,10 +439,10 @@
         40.37,
         39.97,
         38.97,
-        37.725
+        37.69
       ],
-      "ma50": 42.1593,
-      "distance50_pct": -10.52,
+      "ma50": 42.1586,
+      "distance50_pct": -10.6,
       "below50": true,
       "crossed_below50": false,
       "signal50": "BELOW",
@@ -455,9 +455,9 @@
     {
       "ticker": "ASML",
       "as_of_date": "2026-12-30",
-      "checked_at_utc": "2026-12-30T20:54:50+00:00",
-      "price_mode": "indicative session quote (may be delayed)",
-      "price": 1372.97,
+      "checked_at_utc": "2026-12-30T21:27:00+00:00",
+      "price_mode": "completed daily close",
+      "price": 1367.67,
       "status": "ok",
       "trend30": [
         1383.11,
@@ -489,15 +489,15 @@
         1344.54,
         1402.11,
         1375.28,
-        1372.97
+        1367.67
       ],
-      "ma50": 1422.7434,
-      "distance50_pct": -3.5,
+      "ma50": 1422.6374,
+      "distance50_pct": -3.86,
       "below50": true,
       "crossed_below50": false,
       "signal50": "BELOW",
-      "ma200": 1591.8175,
-      "distance200_pct": -13.75,
+      "ma200": 1591.791,
+      "distance200_pct": -14.08,
       "below200": true,
       "crossed_below200": false,
       "signal200": "BELOW"
@@ -505,9 +505,9 @@
     {
       "ticker": "GOOG",
       "as_of_date": "2026-12-30",
-      "checked_at_utc": "2026-12-30T20:54:50+00:00",
-      "price_mode": "indicative session quote (may be delayed)",
-      "price": 278.81,
+      "checked_at_utc": "2026-12-30T21:27:00+00:00",
+      "price_mode": "completed daily close",
+      "price": 278.39,
       "status": "ok",
       "trend30": [
         277.6,
@@ -539,15 +539,15 @@
         289.2,
         285.76,
         281.75,
-        278.81
+        278.39
       ],
-      "ma50": 286.0604,
-      "distance50_pct": -2.53,
+      "ma50": 286.052,
+      "distance50_pct": -2.68,
       "below50": true,
       "crossed_below50": false,
       "signal50": "BELOW",
-      "ma200": 331.0182,
-      "distance200_pct": -15.77,
+      "ma200": 331.0161,
+      "distance200_pct": -15.9,
       "below200": true,
       "crossed_below200": false,
       "signal200": "BELOW"
@@ -555,9 +555,9 @@
     {
       "ticker": "TSM",
       "as_of_date": "2026-12-30",
-      "checked_at_utc": "2026-12-30T20:54:50+00:00",
-      "price_mode": "indicative session quote (may be delayed)",
-      "price": 342.2,
+      "checked_at_utc": "2026-12-30T21:27:00+00:00",
+      "price_mode": "completed daily close",
+      "price": 341.38,
       "status": "ok",
       "trend30": [
         359.69,
@@ -589,15 +589,15 @@
         348.11,
         348.03,
         342.59,
-        342.2
+        341.38
       ],
-      "ma50": 371.5572,
-      "distance50_pct": -7.9,
+      "ma50": 371.5408,
+      "distance50_pct": -8.12,
       "below50": true,
       "crossed_below50": false,
       "signal50": "BELOW",
-      "ma200": 402.0109,
-      "distance200_pct": -14.88,
+      "ma200": 402.0068,
+      "distance200_pct": -15.08,
       "below200": true,
       "crossed_below200": false,
       "signal200": "BELOW"
@@ -605,9 +605,9 @@
     {
       "ticker": "MU",
       "as_of_date": "2026-12-30",
-      "checked_at_utc": "2026-12-30T20:54:50+00:00",
-      "price_mode": "indicative session quote (may be delayed)",
-      "price": 698.66,
+      "checked_at_utc": "2026-12-30T21:27:00+00:00",
+      "price_mode": "completed daily close",
+      "price": 698.22,
       "status": "ok",
       "trend30": [
         712.42,
@@ -639,15 +639,15 @@
         760.19,
         746.26,
         712.35,
-        698.66
+        698.22
       ],
-      "ma50": 765.0868,
-      "distance50_pct": -8.68,
+      "ma50": 765.078,
+      "distance50_pct": -8.74,
       "below50": true,
       "crossed_below50": false,
       "signal50": "BELOW",
-      "ma200": 814.4584,
-      "distance200_pct": -14.22,
+      "ma200": 814.4562,
+      "distance200_pct": -14.27,
       "below200": true,
       "crossed_below200": false,
       "signal200": "BELOW"
@@ -655,9 +655,9 @@
     {
       "ticker": "IREN",
       "as_of_date": "2026-12-30",
-      "checked_at_utc": "2026-12-30T20:54:50+00:00",
-      "price_mode": "indicative session quote (may be delayed)",
-      "price": 13.055,
+      "checked_at_utc": "2026-12-30T21:27:00+00:00",
+      "price_mode": "completed daily close",
+      "price": 13.04,
       "status": "ok",
       "trend30": [
         15.805,
@@ -689,15 +689,15 @@
         13.74,
         13.97,
         14.12,
-        13.055
+        13.04
       ],
-      "ma50": 17.4565,
-      "distance50_pct": -25.21,
+      "ma50": 17.4562,
+      "distance50_pct": -25.3,
       "below50": true,
       "crossed_below50": false,
       "signal50": "BELOW",
-      "ma200": 38.0676,
-      "distance200_pct": -65.71,
+      "ma200": 38.0675,
+      "distance200_pct": -65.75,
       "below200": true,
       "crossed_below200": false,
       "signal200": "BELOW"
@@ -705,8 +705,8 @@
     {
       "ticker": "NBIS",
       "as_of_date": "2026-12-30",
-      "checked_at_utc": "2026-12-30T20:54:50+00:00",
-      "price_mode": "indicative session quote (may be delayed)",
+      "checked_at_utc": "2026-12-30T21:27:00+00:00",
+      "price_mode": "completed daily close",
       "price": 88.2,
       "status": "ok",
       "trend30": [
