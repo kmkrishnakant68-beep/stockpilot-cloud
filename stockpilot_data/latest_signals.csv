@@ -1,16 +1,16 @@
 ticker,as_of_date,price,ma50,ma200,distance50_pct,distance200_pct,signal50,signal200,below50,below200,crossed_below50,crossed_below200,price_mode,checked_at_utc,status
-MSFT,2026-12-31,457.31,489.8782,451.7118,-6.65,1.24,BELOW,AT / ABOVE,True,False,False,False,completed daily close,2026-12-31T21:04:47+00:00,ok
-GOOGL,2026-12-31,281.25,287.9184,333.4817,-2.32,-15.66,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-31T21:04:47+00:00,ok
-NVDA,2026-12-31,134.85,160.9814,197.1933,-16.23,-31.62,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-31T21:04:47+00:00,ok
-AMD,2026-12-31,466.37,480.179,463.6604,-2.88,0.58,BELOW,AT / ABOVE,True,False,False,False,completed daily close,2026-12-31T21:04:47+00:00,ok
-META,2026-12-31,703.13,649.1748,631.4534,8.31,11.35,AT / ABOVE,AT / ABOVE,False,False,False,False,completed daily close,2026-12-31T21:04:47+00:00,ok
-AVGO,2026-12-31,386.85,342.9256,370.7665,12.81,4.34,AT / ABOVE,AT / ABOVE,False,False,False,False,completed daily close,2026-12-31T21:04:47+00:00,ok
-VOO,2026-12-31,664.85,676.4176,678.8745,-1.71,-2.07,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-31T21:04:47+00:00,ok
-SMH,2026-12-31,431.04,468.4112,530.3132,-7.98,-18.72,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-31T21:04:47+00:00,ok
-DRAM,2026-12-31,37.2901,41.95,,-11.11,,BELOW,INSUFFICIENT HISTORY,True,,False,False,completed daily close,2026-12-31T21:04:47+00:00,ok
-ASML,2026-12-31,1354.29,1417.1064,1591.6167,-4.43,-14.91,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-31T21:04:47+00:00,ok
-GOOG,2026-12-31,277.68,284.8776,330.8575,-2.53,-16.07,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-31T21:04:47+00:00,ok
-TSM,2026-12-31,339.305,369.8253,401.9734,-8.25,-15.59,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-31T21:04:47+00:00,ok
-MU,2026-12-31,680.03,760.7572,815.5479,-10.61,-16.62,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-31T21:04:47+00:00,ok
-IREN,2026-12-31,12.63,17.1764,37.9159,-26.47,-66.69,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-31T21:04:47+00:00,ok
-NBIS,2026-12-31,85.94,114.6242,179.0657,-25.02,-52.01,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-31T21:04:47+00:00,ok
+MSFT,2026-12-31,457.31,489.8782,451.7118,-6.65,1.24,BELOW,AT / ABOVE,True,False,False,False,completed daily close,2026-12-31T21:25:59+00:00,ok
+GOOGL,2026-12-31,281.25,287.9184,333.4817,-2.32,-15.66,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-31T21:25:59+00:00,ok
+NVDA,2026-12-31,134.85,160.9814,197.1933,-16.23,-31.62,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-31T21:25:59+00:00,ok
+AMD,2026-12-31,466.37,480.179,463.6604,-2.88,0.58,BELOW,AT / ABOVE,True,False,False,False,completed daily close,2026-12-31T21:25:59+00:00,ok
+META,2026-12-31,703.13,649.1748,631.4534,8.31,11.35,AT / ABOVE,AT / ABOVE,False,False,False,False,completed daily close,2026-12-31T21:25:59+00:00,ok
+AVGO,2026-12-31,386.85,342.9256,370.7665,12.81,4.34,AT / ABOVE,AT / ABOVE,False,False,False,False,completed daily close,2026-12-31T21:25:59+00:00,ok
+VOO,2026-12-31,665.01,676.4208,678.8753,-1.69,-2.04,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-31T21:25:59+00:00,ok
+SMH,2026-12-31,431.04,468.4112,530.3132,-7.98,-18.72,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-31T21:25:59+00:00,ok
+DRAM,2026-12-31,37.32,41.9506,,-11.04,,BELOW,INSUFFICIENT HISTORY,True,,False,False,completed daily close,2026-12-31T21:25:59+00:00,ok
+ASML,2026-12-31,1354.29,1417.1064,1591.6167,-4.43,-14.91,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-31T21:25:59+00:00,ok
+GOOG,2026-12-31,277.68,284.8776,330.8575,-2.53,-16.07,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-31T21:25:59+00:00,ok
+TSM,2026-12-31,339.09,369.821,401.9723,-8.31,-15.64,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-31T21:25:59+00:00,ok
+MU,2026-12-31,680.03,760.7572,815.5479,-10.61,-16.62,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-31T21:25:59+00:00,ok
+IREN,2026-12-31,12.63,17.1764,37.9159,-26.47,-66.69,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-31T21:25:59+00:00,ok
+NBIS,2026-12-31,85.94,114.6242,179.0657,-25.02,-52.01,BELOW,BELOW,True,True,False,False,completed daily close,2026-12-31T21:25:59+00:00,ok
